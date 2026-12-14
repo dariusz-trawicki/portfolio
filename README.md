@@ -1,9 +1,10 @@
 
-# Dariusz Trawicki — MLOps / DevOps Engineer
-**Open to:** MLOps / DevOps / ML Engineer roles · B2B or employment · remote
+# Dariusz Trawicki — ML / MLOps Engineer, PhD in Control Engineering
 
-**Contact:**
-[LinkedIn](https://www.linkedin.com/in/dariusz-trawicki-7809582b0/) · dariusz.trawicki@dartit.pl
+Hands-on projects in machine learning, LLMs, data engineering and MLOps.
+Most projects are self-contained, documented.
+
+Contact: LinkedIn · dariusz.trawicki@dartit.pl
 
 ## Structure
 
